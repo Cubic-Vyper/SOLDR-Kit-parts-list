@@ -1,4 +1,4 @@
-# SOLDR replacement parts list (unofficial)
+# SOLDR Kit parts list (unofficial)
 
 A community-made list of parts for the SOLDR soldering kit, based on hand measurements of one kit. It is not made or endorsed by SOLDR.
 
