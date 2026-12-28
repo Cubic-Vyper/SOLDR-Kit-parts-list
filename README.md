@@ -39,11 +39,14 @@ The feet and diffuser are in the project files. Print the diffuser in PLA. The f
 
 ## Photos
 
-**[Photo 1: all measured parts]**
+<img width="660" height="801" alt="image" src="https://github.com/user-attachments/assets/233dbc0b-ab62-4ffa-bcd3-ffcc2edb40a3" />
 
-**[Photo 2: battery]**
 
-**[Photo 3: fan]**
+<img width="559" height="287" alt="image" src="https://github.com/user-attachments/assets/274dbfe2-f7f3-4b1a-8130-b9347f91f358" />
+
+
+<img width="639" height="477" alt="image" src="https://github.com/user-attachments/assets/c58ceeb6-ee2a-4b9b-b375-7aee63315415" />
+
 
 ## Battery safety
 Never charge or use a swollen, dented or damaged cell. Before connecting a replacement, check its protection circuit, plug type and wire polarity. A matching plug can be wired backwards.
