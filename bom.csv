@@ -1,0 +1,54 @@
+Module,Manual ref,Part,Specification (mm),Qty,Status,Notes
+Case,B,Front plate,"Sheet, 4 holes; size needed",1,Not measured,See alternatives in README
+Case,C,Back plate,"Sheet, 4 holes; size needed",1,Not measured,See alternatives in README
+Case,I,Long screw,"M3 x 32, partly threaded",2,Likely match,
+Case,J,Machine screw,"M3 x 6 wafer head, about 7 head",4,Likely match,
+Case,K,Wide-head screw,"3 x 8 self-tapping, wafer head",6,Likely match,
+Case,M,Heat-set insert,"M3, 4 OD x 3 long, knurled",2,Likely match,
+Case,N,Small screw,"2 x 6 countersunk, self-tapping",2,Unconfirmed,Manual says 2mm screws; check length
+Case,O,Metal washer,"M3, 5 to 6 OD",8,Likely match,Measured 5; manual says 6; check fit
+Case,P,Hex nut,M3,2,Likely match,
+Case,Q,Black washer,"Metal, 3.2 ID x 5.8 OD x 1.1",2,Likely match,
+Fan + light,A,Magnet,6 x 2 disc,8,Likely match,
+Fan + light,B,Small screw,"2 x 6 countersunk, self-tapping",6,Likely match,
+Fan + light,D,Circuit board,Custom,1,Buy from SOLDR,Sold on their website
+Fan + light,H,Battery,"18500 Li-ion, 3.7 V, 1600 mAh, with leads and board under wrapper",1,Likely match,"Match protection, plug and polarity"
+Fan + light,I,Carbon filter,"Activated carbon, 54 x 50.5 x 10",1,Likely match,Cut to size
+Fan + light,M,Fan,"12 V axial, 50 x 50 x 15",1,Likely match,Check plug and polarity
+Helping hands (all 4),A,Magnet,6 x 2 disc,12,Likely match,3 per hand
+Helping hands (all 4),B,Tube,5 OD x 2 ID x 8; PTFE works,8,Reported to work,2 per hand
+Helping hands (all 4),C,Long thin screw,"2 x 14 countersunk, self-tapping",8,Likely match,2 per hand
+Helping hands (all 4),D,Small screw,"2 x 6 countersunk, self-tapping",8,Likely match,2 per hand
+Helping hands (all 4),E,Compression spring,"0.5 wire, 5 OD, about 25 long",4,Likely match,All 5 springs are the same
+Flux syringe,A,Magnet,6 x 2 disc,2,Likely match,
+Flux syringe,D,Dispensing tip,Blunt needle; gauge and fitting needed,1,Not measured,
+Flux syringe,F,O-ring,"About 14 ID x 17 OD, 1.7 section",2,Likely match,
+Flush cutter holder,A,Magnet,6 x 2 disc,4,Likely match,
+Flush cutter holder,C,Flush cutter,Small flush cutter,1,Likely match,Check holder fit
+Flush cutter holder,D,Screwdriver bit,Cross-head hex bit; size needed,2,Not measured,
+Wire stripper,A,Magnet,6 x 2 disc,2,Likely match,
+Wire stripper,B,Blade,"V-notch, 7.9 x 12.5 x 2.3",2,Unknown,No standard match identified
+Wire stripper,C,Small screw,"2 x 6 countersunk, self-tapping",6,Likely match,
+Wire stripper,D,Compression spring,"0.5 wire, 5 OD, about 25 long",1,Likely match,All 5 springs are the same
+Accessory holder,A,Magnet,6 x 2 disc,6,Likely match,
+Accessory holder,C,Knife,No. 25 blade,1,Unconfirmed,Assumes your blade belongs here
+Accessory holder,D,Tips,Size and type needed,4,Not measured,
+Accessory holder,E,Tweezers,"Two, curved in drawing",2,Not measured,
+Cable spool,A,Magnet,6 x 2 disc,4,Likely match,
+Cable spool,F,USB cable,"USB-C to USB-C, 5 A (100 W) e-marked",1,Unconfirmed,Power source needs PD or QC 3.0; measure length
+Tip cleaner,A,Magnet,6 x 2 disc,2,Likely match,
+Tip cleaner,B,Brass brush,33 x 8.6 x 14; base 39.5 x 12.5 x 6,1,Unknown,No standard match identified; See alternatives in README
+Pen holder,A,Magnet,6 x 2 disc,14,Likely match,
+Pen holder,C,Small screw,"2 x 6 countersunk, self-tapping",4,Likely match,
+Pen holder,E,Soldering pen,Aifen A11 with SOLDR custom firmware,1,Likely match,Came with this kit; a stock A11 may behave differently
+Solder + braid spool,,Magnet,6 x 2 disc,2,Likely match,Not drawn in manual
+Solder + braid spool,,Solder wire,Any,1,Likely match,
+Solder + braid spool,,Solder braid,Any,1,Likely match,
+Microscope mount (premium add-on),A,Magnet,6 x 2 disc,4,Likely match,
+Microscope mount (premium add-on),G,Prism,Optical prism; size needed,1,Not measured,
+Multimeter (premium add-on),A,Magnet,6 x 2 disc,4,Likely match,
+Multimeter (premium add-on),C,Multimeter,Aneng AN101,1,Likely match,Model from manual
+Unassigned (your count minus listed),,Magnet,6 x 2 disc,~6,Unconfirmed,"~62 counted, 56 listed without premium add-ons"
+Unassigned (your count minus listed),,Small screw,"2 x 6 countersunk, self-tapping",1,Unconfirmed,"27 counted, 26 listed"
+Unassigned (your count minus listed),,Long thin screw,"2 x 14 countersunk, self-tapping",2,Unconfirmed,"10 counted, 8 listed"
+Unassigned (your count minus listed),,Wide-head screw,"3 x 8 self-tapping, wafer head",1,Unconfirmed,"7 counted, 6 listed"
